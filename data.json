@@ -1,5 +1,5 @@
 {
-  "generado": "2026-11-30T17:44:50.341222+00:00",
+  "generado": "2026-12-01T00:15:44.317643+00:00",
   "nota": "Datos sincronizados automáticamente desde KoboToolbox. La base territorial oficial se mantiene separada de los lugares adicionales reportados pendientes de validación.",
   "programas": [
     {
@@ -7054,7 +7054,7 @@
       "tipo_duracion": "Sí, tiene fecha de finalización definida",
       "fecha_fin": "2026-11-30",
       "duracion_aproximada": "",
-      "estado_programa": "Próximo a finalizar",
+      "estado_programa": "Finalizado",
       "contraparte_gubernamental": "Aliado Estrategico",
       "monto_rango": "Prefiere no indicar",
       "monto_rango_codigo": "prefiere_no_indicar",
@@ -14002,8 +14002,7 @@
       },
       "estado": {
         "En ejecución": 3,
-        "Finalizado": 1,
-        "Próximo a finalizar": 1,
+        "Finalizado": 2,
         "En formulación": 1
       },
       "instituciones": {
@@ -14163,8 +14162,7 @@
       },
       "estado": {
         "En ejecución": 7,
-        "Finalizado": 2,
-        "Próximo a finalizar": 1,
+        "Finalizado": 3,
         "En formulación": 1
       },
       "instituciones": {
@@ -14253,46 +14251,46 @@
   },
   "matriz_sector_municipio": {
     "Desarrollo económico local": {
+      "Olopa": 7,
       "Jocotán": 9,
       "Chiquimula": 5,
-      "Olopa": 7,
       "Camotán": 7,
       "Esquipulas": 3,
       "Concepción las Minas": 4,
       "Ipala": 3,
       "San Jacinto": 4,
       "San Juan Ermita": 5,
-      "San José la Arada": 1,
-      "Quezaltepeque": 1
+      "Quezaltepeque": 1,
+      "San José la Arada": 1
     },
     "Seguridad alimentaria y nutricional": {
-      "Jocotán": 6,
       "Camotán": 6,
+      "Jocotán": 6,
       "Chiquimula": 3,
-      "Ipala": 3,
-      "San Jacinto": 3,
       "Concepción las Minas": 2,
       "Olopa": 7,
+      "Ipala": 3,
+      "San Jacinto": 3,
       "San Juan Ermita": 8,
       "Quezaltepeque": 2,
       "San José la Arada": 1
     },
     "Gobernanza y fortalecimiento institucional": {
-      "Jocotán": 6,
       "Camotán": 5,
+      "Jocotán": 6,
       "Esquipulas": 2,
       "Concepción las Minas": 3,
       "Olopa": 6,
-      "San Juan Ermita": 5,
       "Quezaltepeque": 1,
+      "San Juan Ermita": 5,
       "Ipala": 2,
-      "San José la Arada": 1,
       "Chiquimula": 3,
+      "San José la Arada": 1,
       "San Jacinto": 2
     },
     "Ambiente y cambio climático": {
-      "Jocotán": 7,
       "Camotán": 6,
+      "Jocotán": 7,
       "Chiquimula": 3,
       "Esquipulas": 1,
       "Concepción las Minas": 2,
@@ -14303,8 +14301,8 @@
       "San José la Arada": 1
     },
     "Género": {
-      "Jocotán": 7,
       "Camotán": 6,
+      "Jocotán": 7,
       "Esquipulas": 2,
       "Concepción las Minas": 3,
       "Olopa": 4,
@@ -14317,16 +14315,16 @@
     },
     "Salud": {
       "Chiquimula": 3,
-      "Jocotán": 4,
       "Camotán": 4,
+      "Jocotán": 4,
       "San Juan Ermita": 4,
+      "Olopa": 3,
       "Quezaltepeque": 3,
       "Ipala": 3,
-      "Olopa": 3,
-      "Concepción las Minas": 2,
       "San José la Arada": 2,
-      "San Jacinto": 2,
-      "Esquipulas": 2
+      "Esquipulas": 2,
+      "Concepción las Minas": 2,
+      "San Jacinto": 2
     },
     "Agua y saneamiento": {
       "Chiquimula": 2,
@@ -14334,63 +14332,63 @@
       "Concepción las Minas": 1,
       "Olopa": 4,
       "San Juan Ermita": 4,
-      "Jocotán": 3,
-      "Camotán": 2
+      "Camotán": 2,
+      "Jocotán": 3
     },
     "Infraestructura": {
       "Chiquimula": 2,
-      "Camotán": 3,
-      "Concepción las Minas": 1,
-      "Olopa": 3,
-      "San Juan Ermita": 3,
-      "Jocotán": 3,
       "Quezaltepeque": 1,
+      "Olopa": 3,
+      "Camotán": 3,
+      "Jocotán": 3,
+      "San Juan Ermita": 3,
+      "Concepción las Minas": 1,
       "Ipala": 1,
       "San Jacinto": 1
     },
     "Educación": {
-      "Jocotán": 5,
       "Camotán": 5,
+      "Jocotán": 5,
       "San Juan Ermita": 2,
+      "Olopa": 2,
       "Quezaltepeque": 2,
       "Ipala": 2,
-      "Olopa": 2,
-      "Concepción las Minas": 1,
       "San José la Arada": 1,
-      "San Jacinto": 1,
+      "Esquipulas": 1,
+      "Concepción las Minas": 1,
       "Chiquimula": 1,
-      "Esquipulas": 1
+      "San Jacinto": 1
     },
     "Protección (niñez, migrantes, víctimas de violencia)": {
-      "Jocotán": 5,
       "Camotán": 3,
+      "Jocotán": 5,
       "San Juan Ermita": 3,
-      "Concepción las Minas": 1,
+      "Quezaltepeque": 1,
       "Olopa": 1,
       "San José la Arada": 1,
-      "San Jacinto": 1,
-      "Chiquimula": 1,
-      "Quezaltepeque": 1,
       "Esquipulas": 1,
-      "Ipala": 1
+      "Concepción las Minas": 1,
+      "Ipala": 1,
+      "Chiquimula": 1,
+      "San Jacinto": 1
     },
     "Violencia basada en género": {},
     "Migración y movilidad humana": {
-      "Jocotán": 2,
       "Camotán": 2,
+      "Jocotán": 2,
       "San Juan Ermita": 2,
-      "Concepción las Minas": 1,
       "Olopa": 1,
-      "San Jacinto": 1,
-      "Chiquimula": 1,
       "Esquipulas": 1,
-      "Ipala": 1
+      "Concepción las Minas": 1,
+      "Ipala": 1,
+      "Chiquimula": 1,
+      "San Jacinto": 1
     },
     "Reducción de riesgo ante desastres": {
       "Jocotán": 1,
       "San Juan Ermita": 2,
-      "San José la Arada": 1,
-      "Chiquimula": 1
+      "Chiquimula": 1,
+      "San José la Arada": 1
     }
   },
   "comunidades_sin_cobertura": [
