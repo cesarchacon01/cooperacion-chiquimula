@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-01T00:15:44.317643+00:00",
+  "generado": "2026-12-01T04:46:32.304943+00:00",
   "nota": "Datos sincronizados automáticamente desde KoboToolbox. La base territorial oficial se mantiene separada de los lugares adicionales reportados pendientes de validación.",
   "programas": [
     {
@@ -13150,6 +13150,973 @@
           "area": "Mixta"
         }
       ]
+    },
+    {
+      "organizacion": "Adiso",
+      "tipo_actor": "Sector privado / responsabilidad social empresarial",
+      "trabajo_comunitario": "Sí",
+      "pais_origen": "",
+      "nombre_programa": "Entrega de Pilones para Huertos Escolares",
+      "tipo_atencion": "Emergencia / respuesta humanitaria",
+      "sector": [
+        "Educación",
+        "Seguridad alimentaria y nutricional"
+      ],
+      "modalidad": [
+        "Donación en especie"
+      ],
+      "fecha_inicio": "2026-08-18",
+      "tipo_duracion": "Sí, tiene fecha de finalización definida",
+      "fecha_fin": "2026-08-18",
+      "duracion_aproximada": "",
+      "estado_programa": "Finalizado",
+      "contraparte_gubernamental": "MAGA",
+      "monto_rango": "Prefiere no indicar",
+      "monto_rango_codigo": "prefiere_no_indicar",
+      "fuente_financiamiento": [
+        "Fondos gubernamentales"
+      ],
+      "espacios_coordinacion": [
+        "Mesa de Cooperación",
+        "COMUSAN"
+      ],
+      "disposicion_coordinar": "Sí",
+      "beneficiarios_institucionales": {
+        "Escuelas o centros educativos": null
+      },
+      "municipios_cobertura_institucional": [
+        "Ipala"
+      ],
+      "comunidades": [
+        {
+          "codigo_lugar": "chiquimula_el_sauce_2",
+          "lugar_poblado": "El Sauce",
+          "grupo_priorizado": "Alumnos / estudiantes",
+          "municipio": "Chiquimula",
+          "clasificacion": "Aldea",
+          "viviendas_catalogo": 147,
+          "lat": 14.806022,
+          "lon": -89.45674,
+          "ubicacion_aproximada": false,
+          "ubicacion_referencia": "",
+          "fuera_catalogo": false,
+          "estado_validacion": "Catálogo territorial",
+          "referencia_lugar": "",
+          "poblacion_meta": [
+            "Alumnos / estudiantes"
+          ],
+          "datos_cuantitativos_poblacion": "No",
+          "pm_cantidades": {
+            "Alumnos / estudiantes": null
+          },
+          "poblacion_total_estimada": null,
+          "accion_comunidad": [],
+          "ac_cantidades": {},
+          "etnia": [
+            "Ladino/Mestizo"
+          ],
+          "grupo_etario": [
+            "Niñez (0-12 años)"
+          ],
+          "area": "Rural"
+        },
+        {
+          "codigo_lugar": "ipala_san_francisco",
+          "lugar_poblado": "San Francisco",
+          "grupo_priorizado": "Alumnos / estudiantes",
+          "municipio": "Ipala",
+          "clasificacion": "Aldea",
+          "viviendas_catalogo": 133,
+          "lat": 14.546608,
+          "lon": -89.68699,
+          "ubicacion_aproximada": false,
+          "ubicacion_referencia": "",
+          "fuera_catalogo": false,
+          "estado_validacion": "Catálogo territorial",
+          "referencia_lugar": "",
+          "poblacion_meta": [
+            "Alumnos / estudiantes"
+          ],
+          "datos_cuantitativos_poblacion": "No",
+          "pm_cantidades": {
+            "Alumnos / estudiantes": null
+          },
+          "poblacion_total_estimada": null,
+          "accion_comunidad": [],
+          "ac_cantidades": {},
+          "etnia": [
+            "Ladino/Mestizo"
+          ],
+          "grupo_etario": [
+            "Niñez (0-12 años)"
+          ],
+          "area": "Rural"
+        },
+        {
+          "codigo_lugar": "chiquimula_el_rosario",
+          "lugar_poblado": "El Rosario",
+          "grupo_priorizado": "Alumnos / estudiantes",
+          "municipio": "Chiquimula",
+          "clasificacion": "Finca",
+          "viviendas_catalogo": 5,
+          "lat": 14.774316,
+          "lon": -89.527702,
+          "ubicacion_aproximada": false,
+          "ubicacion_referencia": "",
+          "fuera_catalogo": false,
+          "estado_validacion": "Catálogo territorial",
+          "referencia_lugar": "",
+          "poblacion_meta": [
+            "Alumnos / estudiantes"
+          ],
+          "datos_cuantitativos_poblacion": "No",
+          "pm_cantidades": {
+            "Alumnos / estudiantes": null
+          },
+          "poblacion_total_estimada": null,
+          "accion_comunidad": [],
+          "ac_cantidades": {},
+          "etnia": [
+            "Ladino/Mestizo"
+          ],
+          "grupo_etario": [
+            "Niñez (0-12 años)"
+          ],
+          "area": "Rural"
+        },
+        {
+          "codigo_lugar": "ipala_san_isidro",
+          "lugar_poblado": "San Isidro",
+          "grupo_priorizado": "Alumnos / estudiantes",
+          "municipio": "Ipala",
+          "clasificacion": "Aldea",
+          "viviendas_catalogo": 48,
+          "lat": 14.579394,
+          "lon": -89.66318,
+          "ubicacion_aproximada": false,
+          "ubicacion_referencia": "",
+          "fuera_catalogo": false,
+          "estado_validacion": "Catálogo territorial",
+          "referencia_lugar": "",
+          "poblacion_meta": [
+            "Alumnos / estudiantes"
+          ],
+          "datos_cuantitativos_poblacion": "No",
+          "pm_cantidades": {
+            "Alumnos / estudiantes": null
+          },
+          "poblacion_total_estimada": null,
+          "accion_comunidad": [],
+          "ac_cantidades": {},
+          "etnia": [
+            "Ladino/Mestizo"
+          ],
+          "grupo_etario": [
+            "Niñez (0-12 años)"
+          ],
+          "area": "Rural"
+        },
+        {
+          "codigo_lugar": "ipala_el_jocotillo",
+          "lugar_poblado": "El Jocotillo",
+          "grupo_priorizado": "Alumnos / estudiantes",
+          "municipio": "Ipala",
+          "clasificacion": "Caserío",
+          "viviendas_catalogo": 34,
+          "lat": 14.506016,
+          "lon": -89.59488,
+          "ubicacion_aproximada": false,
+          "ubicacion_referencia": "",
+          "fuera_catalogo": false,
+          "estado_validacion": "Catálogo territorial",
+          "referencia_lugar": "",
+          "poblacion_meta": [
+            "Alumnos / estudiantes"
+          ],
+          "datos_cuantitativos_poblacion": "No",
+          "pm_cantidades": {
+            "Alumnos / estudiantes": null
+          },
+          "poblacion_total_estimada": null,
+          "accion_comunidad": [],
+          "ac_cantidades": {},
+          "etnia": [
+            "Ladino/Mestizo"
+          ],
+          "grupo_etario": [
+            "Niñez (0-12 años)"
+          ],
+          "area": "Rural"
+        },
+        {
+          "codigo_lugar": "ipala_el_chaguite",
+          "lugar_poblado": "El Chaguite",
+          "grupo_priorizado": "Alumnos / estudiantes",
+          "municipio": "Ipala",
+          "clasificacion": "Caserío",
+          "viviendas_catalogo": 57,
+          "lat": 14.638319,
+          "lon": -89.58161,
+          "ubicacion_aproximada": false,
+          "ubicacion_referencia": "",
+          "fuera_catalogo": false,
+          "estado_validacion": "Catálogo territorial",
+          "referencia_lugar": "",
+          "poblacion_meta": [
+            "Alumnos / estudiantes"
+          ],
+          "datos_cuantitativos_poblacion": "No",
+          "pm_cantidades": {
+            "Alumnos / estudiantes": null
+          },
+          "poblacion_total_estimada": null,
+          "accion_comunidad": [],
+          "ac_cantidades": {},
+          "etnia": [
+            "Ladino/Mestizo"
+          ],
+          "grupo_etario": [
+            "Niñez (0-12 años)"
+          ],
+          "area": "Rural"
+        },
+        {
+          "codigo_lugar": "ipala_el_chaparroncito",
+          "lugar_poblado": "El Chaparroncito",
+          "grupo_priorizado": "Alumnos / estudiantes",
+          "municipio": "Ipala",
+          "clasificacion": "Aldea",
+          "viviendas_catalogo": 178,
+          "lat": 14.567819,
+          "lon": -89.65621,
+          "ubicacion_aproximada": false,
+          "ubicacion_referencia": "",
+          "fuera_catalogo": false,
+          "estado_validacion": "Catálogo territorial",
+          "referencia_lugar": "",
+          "poblacion_meta": [
+            "Alumnos / estudiantes"
+          ],
+          "datos_cuantitativos_poblacion": "No",
+          "pm_cantidades": {
+            "Alumnos / estudiantes": null
+          },
+          "poblacion_total_estimada": null,
+          "accion_comunidad": [],
+          "ac_cantidades": {},
+          "etnia": [
+            "Ladino/Mestizo"
+          ],
+          "grupo_etario": [
+            "Niñez (0-12 años)"
+          ],
+          "area": "Rural"
+        },
+        {
+          "codigo_lugar": "ipala_monte_grande",
+          "lugar_poblado": "Monte Grande",
+          "grupo_priorizado": "Alumnos / estudiantes",
+          "municipio": "Ipala",
+          "clasificacion": "Caserío",
+          "viviendas_catalogo": 13,
+          "lat": 14.642846,
+          "lon": -89.556975,
+          "ubicacion_aproximada": false,
+          "ubicacion_referencia": "",
+          "fuera_catalogo": false,
+          "estado_validacion": "Catálogo territorial",
+          "referencia_lugar": "",
+          "poblacion_meta": [
+            "Alumnos / estudiantes"
+          ],
+          "datos_cuantitativos_poblacion": "No",
+          "pm_cantidades": {
+            "Alumnos / estudiantes": null
+          },
+          "poblacion_total_estimada": null,
+          "accion_comunidad": [],
+          "ac_cantidades": {},
+          "etnia": [
+            "Ladino/Mestizo"
+          ],
+          "grupo_etario": [
+            "Niñez (0-12 años)"
+          ],
+          "area": "Rural"
+        },
+        {
+          "codigo_lugar": "ipala_la_laguna",
+          "lugar_poblado": "La Laguna",
+          "grupo_priorizado": "Alumnos / estudiantes",
+          "municipio": "Ipala",
+          "clasificacion": "Caserío",
+          "viviendas_catalogo": 9,
+          "lat": 14.632802,
+          "lon": -89.546671,
+          "ubicacion_aproximada": false,
+          "ubicacion_referencia": "",
+          "fuera_catalogo": false,
+          "estado_validacion": "Catálogo territorial",
+          "referencia_lugar": "",
+          "poblacion_meta": [
+            "Alumnos / estudiantes"
+          ],
+          "datos_cuantitativos_poblacion": "No",
+          "pm_cantidades": {
+            "Alumnos / estudiantes": null
+          },
+          "poblacion_total_estimada": null,
+          "accion_comunidad": [],
+          "ac_cantidades": {},
+          "etnia": [
+            "Ladino/Mestizo"
+          ],
+          "grupo_etario": [
+            "Niñez (0-12 años)"
+          ],
+          "area": "Rural"
+        },
+        {
+          "codigo_lugar": "ipala_ciracil",
+          "lugar_poblado": "Ciracil",
+          "grupo_priorizado": "Alumnos / estudiantes",
+          "municipio": "Ipala",
+          "clasificacion": "Caserío",
+          "viviendas_catalogo": 40,
+          "lat": 14.657193,
+          "lon": -89.56969,
+          "ubicacion_aproximada": false,
+          "ubicacion_referencia": "",
+          "fuera_catalogo": false,
+          "estado_validacion": "Catálogo territorial",
+          "referencia_lugar": "",
+          "poblacion_meta": [
+            "Alumnos / estudiantes"
+          ],
+          "datos_cuantitativos_poblacion": "No",
+          "pm_cantidades": {
+            "Alumnos / estudiantes": null
+          },
+          "poblacion_total_estimada": null,
+          "accion_comunidad": [],
+          "ac_cantidades": {},
+          "etnia": [
+            "Ladino/Mestizo"
+          ],
+          "grupo_etario": [
+            "Niñez (0-12 años)"
+          ],
+          "area": "Rural"
+        },
+        {
+          "codigo_lugar": "ipala_cruz_de_villeda",
+          "lugar_poblado": "Cruz De Villeda",
+          "grupo_priorizado": "Alumnos / estudiantes",
+          "municipio": "Ipala",
+          "clasificacion": "Caserío",
+          "viviendas_catalogo": 32,
+          "lat": 14.619653,
+          "lon": -89.667463,
+          "ubicacion_aproximada": false,
+          "ubicacion_referencia": "",
+          "fuera_catalogo": false,
+          "estado_validacion": "Catálogo territorial",
+          "referencia_lugar": "",
+          "poblacion_meta": [
+            "Alumnos / estudiantes"
+          ],
+          "datos_cuantitativos_poblacion": "No",
+          "pm_cantidades": {
+            "Alumnos / estudiantes": null
+          },
+          "poblacion_total_estimada": null,
+          "accion_comunidad": [],
+          "ac_cantidades": {},
+          "etnia": [
+            "Ladino/Mestizo"
+          ],
+          "grupo_etario": [
+            "Niñez (0-12 años)"
+          ],
+          "area": "Rural"
+        },
+        {
+          "codigo_lugar": "ipala_jicamapa",
+          "lugar_poblado": "Jicamapa",
+          "grupo_priorizado": "Alumnos / estudiantes",
+          "municipio": "Ipala",
+          "clasificacion": "Aldea",
+          "viviendas_catalogo": 263,
+          "lat": 14.660755,
+          "lon": -89.63509,
+          "ubicacion_aproximada": false,
+          "ubicacion_referencia": "",
+          "fuera_catalogo": false,
+          "estado_validacion": "Catálogo territorial",
+          "referencia_lugar": "",
+          "poblacion_meta": [
+            "Alumnos / estudiantes"
+          ],
+          "datos_cuantitativos_poblacion": "No",
+          "pm_cantidades": {
+            "Alumnos / estudiantes": null
+          },
+          "poblacion_total_estimada": null,
+          "accion_comunidad": [],
+          "ac_cantidades": {},
+          "etnia": [
+            "Ladino/Mestizo"
+          ],
+          "grupo_etario": [
+            "Niñez (0-12 años)"
+          ],
+          "area": "Rural"
+        },
+        {
+          "codigo_lugar": "ipala_los_horcones",
+          "lugar_poblado": "Los Horcones",
+          "grupo_priorizado": "Alumnos / estudiantes",
+          "municipio": "Ipala",
+          "clasificacion": "Caserío",
+          "viviendas_catalogo": 57,
+          "lat": 14.547485,
+          "lon": -89.691673,
+          "ubicacion_aproximada": false,
+          "ubicacion_referencia": "",
+          "fuera_catalogo": false,
+          "estado_validacion": "Catálogo territorial",
+          "referencia_lugar": "",
+          "poblacion_meta": [
+            "Alumnos / estudiantes"
+          ],
+          "datos_cuantitativos_poblacion": "No",
+          "pm_cantidades": {
+            "Alumnos / estudiantes": null
+          },
+          "poblacion_total_estimada": null,
+          "accion_comunidad": [],
+          "ac_cantidades": {},
+          "etnia": [
+            "Ladino/Mestizo"
+          ],
+          "grupo_etario": [
+            "Niñez (0-12 años)"
+          ],
+          "area": "Rural"
+        },
+        {
+          "codigo_lugar": "ipala_la_granja",
+          "lugar_poblado": "La Granja",
+          "grupo_priorizado": "Alumnos / estudiantes",
+          "municipio": "Ipala",
+          "clasificacion": "Caserío",
+          "viviendas_catalogo": 38,
+          "lat": 14.643851,
+          "lon": -89.58733,
+          "ubicacion_aproximada": false,
+          "ubicacion_referencia": "",
+          "fuera_catalogo": false,
+          "estado_validacion": "Catálogo territorial",
+          "referencia_lugar": "",
+          "poblacion_meta": [
+            "Alumnos / estudiantes"
+          ],
+          "datos_cuantitativos_poblacion": "No",
+          "pm_cantidades": {
+            "Alumnos / estudiantes": null
+          },
+          "poblacion_total_estimada": null,
+          "accion_comunidad": [],
+          "ac_cantidades": {},
+          "etnia": [
+            "Ladino/Mestizo"
+          ],
+          "grupo_etario": [
+            "Niñez (0-12 años)"
+          ],
+          "area": "Rural"
+        },
+        {
+          "codigo_lugar": "ipala_la_lima",
+          "lugar_poblado": "La Lima",
+          "grupo_priorizado": "Alumnos / estudiantes",
+          "municipio": "Ipala",
+          "clasificacion": "Caserío",
+          "viviendas_catalogo": 48,
+          "lat": 14.525985,
+          "lon": -89.55585,
+          "ubicacion_aproximada": false,
+          "ubicacion_referencia": "",
+          "fuera_catalogo": false,
+          "estado_validacion": "Catálogo territorial",
+          "referencia_lugar": "",
+          "poblacion_meta": [
+            "Alumnos / estudiantes"
+          ],
+          "datos_cuantitativos_poblacion": "No",
+          "pm_cantidades": {
+            "Alumnos / estudiantes": null
+          },
+          "poblacion_total_estimada": null,
+          "accion_comunidad": [],
+          "ac_cantidades": {},
+          "etnia": [
+            "Ladino/Mestizo"
+          ],
+          "grupo_etario": [
+            "Niñez (0-12 años)"
+          ],
+          "area": "Rural"
+        },
+        {
+          "codigo_lugar": "ipala_cofradias",
+          "lugar_poblado": "Cofradias",
+          "grupo_priorizado": "Alumnos / estudiantes",
+          "municipio": "Ipala",
+          "clasificacion": "Caserío",
+          "viviendas_catalogo": 38,
+          "lat": 14.569794,
+          "lon": -89.68219,
+          "ubicacion_aproximada": false,
+          "ubicacion_referencia": "",
+          "fuera_catalogo": false,
+          "estado_validacion": "Catálogo territorial",
+          "referencia_lugar": "",
+          "poblacion_meta": [
+            "Alumnos / estudiantes"
+          ],
+          "datos_cuantitativos_poblacion": "No",
+          "pm_cantidades": {
+            "Alumnos / estudiantes": null
+          },
+          "poblacion_total_estimada": null,
+          "accion_comunidad": [],
+          "ac_cantidades": {},
+          "etnia": [
+            "Ladino/Mestizo"
+          ],
+          "grupo_etario": [
+            "Niñez (0-12 años)"
+          ],
+          "area": "Rural"
+        },
+        {
+          "codigo_lugar": "ipala_cacahuatepeque",
+          "lugar_poblado": "Cacahuatepeque",
+          "grupo_priorizado": "Alumnos / estudiantes",
+          "municipio": "Ipala",
+          "clasificacion": "Aldea",
+          "viviendas_catalogo": 119,
+          "lat": 14.529763,
+          "lon": -89.54929,
+          "ubicacion_aproximada": false,
+          "ubicacion_referencia": "",
+          "fuera_catalogo": false,
+          "estado_validacion": "Catálogo territorial",
+          "referencia_lugar": "",
+          "poblacion_meta": [
+            "Alumnos / estudiantes"
+          ],
+          "datos_cuantitativos_poblacion": "No",
+          "pm_cantidades": {
+            "Alumnos / estudiantes": null
+          },
+          "poblacion_total_estimada": null,
+          "accion_comunidad": [],
+          "ac_cantidades": {},
+          "etnia": [
+            "Ladino/Mestizo"
+          ],
+          "grupo_etario": [
+            "Niñez (0-12 años)"
+          ],
+          "area": "Rural"
+        },
+        {
+          "codigo_lugar": "ipala_el_amatillo",
+          "lugar_poblado": "El Amatillo",
+          "grupo_priorizado": "Alumnos / estudiantes",
+          "municipio": "Ipala",
+          "clasificacion": "Aldea",
+          "viviendas_catalogo": 113,
+          "lat": 14.529354,
+          "lon": -89.59642,
+          "ubicacion_aproximada": false,
+          "ubicacion_referencia": "",
+          "fuera_catalogo": false,
+          "estado_validacion": "Catálogo territorial",
+          "referencia_lugar": "",
+          "poblacion_meta": [
+            "Alumnos / estudiantes"
+          ],
+          "datos_cuantitativos_poblacion": "No",
+          "pm_cantidades": {
+            "Alumnos / estudiantes": null
+          },
+          "poblacion_total_estimada": null,
+          "accion_comunidad": [],
+          "ac_cantidades": {},
+          "etnia": [
+            "Ladino/Mestizo"
+          ],
+          "grupo_etario": [
+            "Niñez (0-12 años)"
+          ],
+          "area": "Rural"
+        },
+        {
+          "codigo_lugar": "ipala_la_coronada",
+          "lugar_poblado": "La Coronada",
+          "grupo_priorizado": "Alumnos / estudiantes",
+          "municipio": "Ipala",
+          "clasificacion": "Aldea",
+          "viviendas_catalogo": 125,
+          "lat": 14.617298,
+          "lon": -89.58763,
+          "ubicacion_aproximada": false,
+          "ubicacion_referencia": "",
+          "fuera_catalogo": false,
+          "estado_validacion": "Catálogo territorial",
+          "referencia_lugar": "",
+          "poblacion_meta": [
+            "Alumnos / estudiantes"
+          ],
+          "datos_cuantitativos_poblacion": "No",
+          "pm_cantidades": {
+            "Alumnos / estudiantes": null
+          },
+          "poblacion_total_estimada": null,
+          "accion_comunidad": [],
+          "ac_cantidades": {},
+          "etnia": [
+            "Ladino/Mestizo"
+          ],
+          "grupo_etario": [
+            "Niñez (0-12 años)"
+          ],
+          "area": "Rural"
+        },
+        {
+          "codigo_lugar": "ipala_el_obraje",
+          "lugar_poblado": "El Obraje",
+          "grupo_priorizado": "Alumnos / estudiantes",
+          "municipio": "Ipala",
+          "clasificacion": "Aldea",
+          "viviendas_catalogo": 225,
+          "lat": 14.624259,
+          "lon": -89.63506,
+          "ubicacion_aproximada": false,
+          "ubicacion_referencia": "",
+          "fuera_catalogo": false,
+          "estado_validacion": "Catálogo territorial",
+          "referencia_lugar": "",
+          "poblacion_meta": [
+            "Alumnos / estudiantes"
+          ],
+          "datos_cuantitativos_poblacion": "No",
+          "pm_cantidades": {
+            "Alumnos / estudiantes": null
+          },
+          "poblacion_total_estimada": null,
+          "accion_comunidad": [],
+          "ac_cantidades": {},
+          "etnia": [
+            "Ladino/Mestizo"
+          ],
+          "grupo_etario": [
+            "Niñez (0-12 años)"
+          ],
+          "area": "Rural"
+        },
+        {
+          "codigo_lugar": "ipala_la_pila",
+          "lugar_poblado": "La Pila",
+          "grupo_priorizado": "Alumnos / estudiantes",
+          "municipio": "Ipala",
+          "clasificacion": "Caserío",
+          "viviendas_catalogo": 100,
+          "lat": 14.624589,
+          "lon": -89.65533,
+          "ubicacion_aproximada": false,
+          "ubicacion_referencia": "",
+          "fuera_catalogo": false,
+          "estado_validacion": "Catálogo territorial",
+          "referencia_lugar": "",
+          "poblacion_meta": [
+            "Alumnos / estudiantes"
+          ],
+          "datos_cuantitativos_poblacion": "No",
+          "pm_cantidades": {
+            "Alumnos / estudiantes": null
+          },
+          "poblacion_total_estimada": null,
+          "accion_comunidad": [],
+          "ac_cantidades": {},
+          "etnia": [
+            "Ladino/Mestizo"
+          ],
+          "grupo_etario": [
+            "Niñez (0-12 años)"
+          ],
+          "area": "Rural"
+        },
+        {
+          "codigo_lugar": "ipala_el_calvario",
+          "lugar_poblado": "El Calvario",
+          "grupo_priorizado": "Alumnos / estudiantes",
+          "municipio": "Ipala",
+          "clasificacion": "Aldea",
+          "viviendas_catalogo": 300,
+          "lat": 14.617164,
+          "lon": -89.61169,
+          "ubicacion_aproximada": false,
+          "ubicacion_referencia": "",
+          "fuera_catalogo": false,
+          "estado_validacion": "Catálogo territorial",
+          "referencia_lugar": "",
+          "poblacion_meta": [
+            "Alumnos / estudiantes"
+          ],
+          "datos_cuantitativos_poblacion": "No",
+          "pm_cantidades": {
+            "Alumnos / estudiantes": null
+          },
+          "poblacion_total_estimada": null,
+          "accion_comunidad": [],
+          "ac_cantidades": {},
+          "etnia": [
+            "Ladino/Mestizo"
+          ],
+          "grupo_etario": [
+            "Niñez (0-12 años)"
+          ],
+          "area": "Rural"
+        },
+        {
+          "codigo_lugar": "ipala_el_suyate",
+          "lugar_poblado": "El Suyate",
+          "grupo_priorizado": "Alumnos / estudiantes",
+          "municipio": "Ipala",
+          "clasificacion": "Caserío",
+          "viviendas_catalogo": 212,
+          "lat": 14.635113,
+          "lon": -89.61962,
+          "ubicacion_aproximada": false,
+          "ubicacion_referencia": "",
+          "fuera_catalogo": false,
+          "estado_validacion": "Catálogo territorial",
+          "referencia_lugar": "",
+          "poblacion_meta": [
+            "Alumnos / estudiantes"
+          ],
+          "datos_cuantitativos_poblacion": "No",
+          "pm_cantidades": {
+            "Alumnos / estudiantes": null
+          },
+          "poblacion_total_estimada": null,
+          "accion_comunidad": [],
+          "ac_cantidades": {},
+          "etnia": [
+            "Ladino/Mestizo"
+          ],
+          "grupo_etario": [
+            "Niñez (0-12 años)"
+          ],
+          "area": "Rural"
+        },
+        {
+          "codigo_lugar": "ipala_el_jocote",
+          "lugar_poblado": "El Jocote",
+          "grupo_priorizado": "Alumnos / estudiantes",
+          "municipio": "Ipala",
+          "clasificacion": "Aldea",
+          "viviendas_catalogo": 62,
+          "lat": 14.65163,
+          "lon": -89.57742,
+          "ubicacion_aproximada": false,
+          "ubicacion_referencia": "",
+          "fuera_catalogo": false,
+          "estado_validacion": "Catálogo territorial",
+          "referencia_lugar": "",
+          "poblacion_meta": [
+            "Alumnos / estudiantes"
+          ],
+          "datos_cuantitativos_poblacion": "No",
+          "pm_cantidades": {
+            "Alumnos / estudiantes": null
+          },
+          "poblacion_total_estimada": null,
+          "accion_comunidad": [],
+          "ac_cantidades": {},
+          "etnia": [
+            "Ladino/Mestizo"
+          ],
+          "grupo_etario": [
+            "Niñez (0-12 años)"
+          ],
+          "area": "Rural"
+        },
+        {
+          "codigo_lugar": "ipala_el_jute",
+          "lugar_poblado": "El Jute",
+          "grupo_priorizado": "Alumnos / estudiantes",
+          "municipio": "Ipala",
+          "clasificacion": "Aldea",
+          "viviendas_catalogo": 113,
+          "lat": 14.550052,
+          "lon": -89.55279,
+          "ubicacion_aproximada": false,
+          "ubicacion_referencia": "",
+          "fuera_catalogo": false,
+          "estado_validacion": "Catálogo territorial",
+          "referencia_lugar": "",
+          "poblacion_meta": [
+            "Alumnos / estudiantes"
+          ],
+          "datos_cuantitativos_poblacion": "No",
+          "pm_cantidades": {
+            "Alumnos / estudiantes": null
+          },
+          "poblacion_total_estimada": null,
+          "accion_comunidad": [],
+          "ac_cantidades": {},
+          "etnia": [
+            "Ladino/Mestizo"
+          ],
+          "grupo_etario": [
+            "Niñez (0-12 años)"
+          ],
+          "area": "Rural"
+        },
+        {
+          "codigo_lugar": "ipala_el_caulote",
+          "lugar_poblado": "El Caulote",
+          "grupo_priorizado": "Alumnos / estudiantes",
+          "municipio": "Ipala",
+          "clasificacion": "Caserío",
+          "viviendas_catalogo": 39,
+          "lat": 14.553415,
+          "lon": -89.66854,
+          "ubicacion_aproximada": false,
+          "ubicacion_referencia": "",
+          "fuera_catalogo": false,
+          "estado_validacion": "Catálogo territorial",
+          "referencia_lugar": "",
+          "poblacion_meta": [
+            "Alumnos / estudiantes"
+          ],
+          "datos_cuantitativos_poblacion": "No",
+          "pm_cantidades": {
+            "Alumnos / estudiantes": null
+          },
+          "poblacion_total_estimada": null,
+          "accion_comunidad": [],
+          "ac_cantidades": {},
+          "etnia": [
+            "Ladino/Mestizo"
+          ],
+          "grupo_etario": [
+            "Niñez (0-12 años)"
+          ],
+          "area": "Rural"
+        },
+        {
+          "codigo_lugar": "ipala_el_cuje",
+          "lugar_poblado": "El Cuje",
+          "grupo_priorizado": "Alumnos / estudiantes",
+          "municipio": "Ipala",
+          "clasificacion": "Caserío",
+          "viviendas_catalogo": 41,
+          "lat": 14.53706,
+          "lon": -89.58217,
+          "ubicacion_aproximada": false,
+          "ubicacion_referencia": "",
+          "fuera_catalogo": false,
+          "estado_validacion": "Catálogo territorial",
+          "referencia_lugar": "",
+          "poblacion_meta": [
+            "Alumnos / estudiantes"
+          ],
+          "datos_cuantitativos_poblacion": "No",
+          "pm_cantidades": {
+            "Alumnos / estudiantes": null
+          },
+          "poblacion_total_estimada": null,
+          "accion_comunidad": [],
+          "ac_cantidades": {},
+          "etnia": [
+            "Ladino/Mestizo"
+          ],
+          "grupo_etario": [
+            "Niñez (0-12 años)"
+          ],
+          "area": "Rural"
+        },
+        {
+          "codigo_lugar": "ipala_los_achiotes",
+          "lugar_poblado": "Los Achiotes",
+          "grupo_priorizado": "Alumnos / estudiantes",
+          "municipio": "Ipala",
+          "clasificacion": "Aldea",
+          "viviendas_catalogo": 159,
+          "lat": 14.486699,
+          "lon": -89.5808,
+          "ubicacion_aproximada": false,
+          "ubicacion_referencia": "",
+          "fuera_catalogo": false,
+          "estado_validacion": "Catálogo territorial",
+          "referencia_lugar": "",
+          "poblacion_meta": [
+            "Alumnos / estudiantes"
+          ],
+          "datos_cuantitativos_poblacion": "No",
+          "pm_cantidades": {
+            "Alumnos / estudiantes": null
+          },
+          "poblacion_total_estimada": null,
+          "accion_comunidad": [],
+          "ac_cantidades": {},
+          "etnia": [
+            "Ladino/Mestizo"
+          ],
+          "grupo_etario": [
+            "Niñez (0-12 años)"
+          ],
+          "area": "Rural"
+        },
+        {
+          "codigo_lugar": "adicional:ipala:la_sarzona",
+          "lugar_poblado": "La Sarzona",
+          "grupo_priorizado": "Alumnos / estudiantes",
+          "municipio": "Ipala",
+          "clasificacion": null,
+          "viviendas_catalogo": null,
+          "lat": 14.576544,
+          "lon": -89.610244,
+          "ubicacion_aproximada": true,
+          "ubicacion_referencia": "Ubicación aproximada dentro del municipio (sin coordenadas en el catálogo)",
+          "fuera_catalogo": true,
+          "estado_validacion": "Pendiente de validación",
+          "referencia_lugar": "Caserío",
+          "poblacion_meta": [
+            "Alumnos / estudiantes"
+          ],
+          "datos_cuantitativos_poblacion": "No",
+          "pm_cantidades": {
+            "Alumnos / estudiantes": null
+          },
+          "poblacion_total_estimada": null,
+          "accion_comunidad": [],
+          "ac_cantidades": {},
+          "etnia": [
+            "Ladino/Mestizo"
+          ],
+          "grupo_etario": [
+            "Niñez (0-12 años)"
+          ],
+          "area": "Rural"
+        }
+      ]
     }
   ],
   "municipios": [
@@ -13298,6 +14265,7 @@
     "Chiquimula": {
       "organizaciones": [
         "Acnur",
+        "Adiso",
         "Asociación Paz y Bien Guatemala",
         "Asociación Santiago Jocotán, ONG",
         "Asociación de Servicios y Desarrollo Socioeconómico de Chiquimula -ASEDECHI-",
@@ -13305,14 +14273,14 @@
         "OPS",
         "Organización de las Naciones Unidas para Alimentación y Agricultura -FAO-"
       ],
-      "total_programas": 7,
-      "comunidades_cubiertas": 13,
+      "total_programas": 8,
+      "comunidades_cubiertas": 14,
       "comunidades_total_catalogo": 124,
       "inversion_estimada": 0,
       "sectores": {
         "Desarrollo económico local": 5,
         "Salud": 3,
-        "Seguridad alimentaria y nutricional": 3,
+        "Seguridad alimentaria y nutricional": 4,
         "Agua y saneamiento": 2,
         "Ambiente y cambio climático": 3,
         "Infraestructura": 2,
@@ -13320,13 +14288,13 @@
         "Reducción de riesgo ante desastres": 1,
         "Género": 2,
         "Migración y movilidad humana": 1,
-        "Educación": 1,
+        "Educación": 2,
         "Protección (niñez, migrantes, víctimas de violencia)": 1
       },
       "estado": {
         "En ejecución": 4,
         "Próximo a finalizar": 1,
-        "Finalizado": 1,
+        "Finalizado": 2,
         "En formulación": 1
       },
       "instituciones": {
@@ -13403,7 +14371,8 @@
       },
       "fuente_financiamiento": {
         "Fondos propios": 1,
-        "Donante internacional": 6
+        "Donante internacional": 6,
+        "Fondos gubernamentales": 1
       },
       "lugares_adicionales_reportados": 2
     },
@@ -13567,30 +14536,32 @@
     "Ipala": {
       "organizaciones": [
         "Acnur",
+        "Adiso",
         "Asociación Paz y Bien Guatemala",
         "Asociación Regional Campesina Ch'ortí' -ASORECH-",
         "Banco Aleman- KfW",
         "OPS"
       ],
-      "total_programas": 6,
-      "comunidades_cubiertas": 3,
+      "total_programas": 7,
+      "comunidades_cubiertas": 27,
       "comunidades_total_catalogo": 80,
       "inversion_estimada": 0,
       "sectores": {
-        "Seguridad alimentaria y nutricional": 3,
+        "Seguridad alimentaria y nutricional": 4,
         "Desarrollo económico local": 3,
         "Ambiente y cambio climático": 1,
         "Gobernanza y fortalecimiento institucional": 2,
         "Género": 2,
         "Infraestructura": 1,
         "Migración y movilidad humana": 1,
-        "Educación": 2,
+        "Educación": 3,
         "Salud": 3,
         "Protección (niñez, migrantes, víctimas de violencia)": 1
       },
       "estado": {
         "En ejecución": 5,
-        "En formulación": 1
+        "En formulación": 1,
+        "Finalizado": 1
       },
       "instituciones": {
         "Municipalidades": {
@@ -13629,7 +14600,7 @@
           "con_cantidad": true
         },
         "Escuelas o centros educativos": {
-          "registros": 1,
+          "registros": 2,
           "cantidad": 0,
           "con_cantidad": false
         },
@@ -13645,9 +14616,10 @@
         }
       },
       "fuente_financiamiento": {
-        "Donante internacional": 6
+        "Donante internacional": 6,
+        "Fondos gubernamentales": 1
       },
-      "lugares_adicionales_reportados": 1
+      "lugares_adicionales_reportados": 2
     },
     "Jocotán": {
       "organizaciones": [
@@ -14251,26 +15223,26 @@
   },
   "matriz_sector_municipio": {
     "Desarrollo económico local": {
-      "Olopa": 7,
       "Jocotán": 9,
+      "Olopa": 7,
       "Chiquimula": 5,
       "Camotán": 7,
       "Esquipulas": 3,
       "Concepción las Minas": 4,
-      "Ipala": 3,
       "San Jacinto": 4,
+      "Ipala": 3,
       "San Juan Ermita": 5,
-      "Quezaltepeque": 1,
-      "San José la Arada": 1
+      "San José la Arada": 1,
+      "Quezaltepeque": 1
     },
     "Seguridad alimentaria y nutricional": {
       "Camotán": 6,
       "Jocotán": 6,
-      "Chiquimula": 3,
-      "Concepción las Minas": 2,
-      "Olopa": 7,
-      "Ipala": 3,
+      "Chiquimula": 4,
       "San Jacinto": 3,
+      "Ipala": 4,
+      "Olopa": 7,
+      "Concepción las Minas": 2,
       "San Juan Ermita": 8,
       "Quezaltepeque": 2,
       "San José la Arada": 1
@@ -14279,11 +15251,11 @@
       "Camotán": 5,
       "Jocotán": 6,
       "Esquipulas": 2,
-      "Concepción las Minas": 3,
       "Olopa": 6,
-      "Quezaltepeque": 1,
-      "San Juan Ermita": 5,
+      "Concepción las Minas": 3,
       "Ipala": 2,
+      "San Juan Ermita": 5,
+      "Quezaltepeque": 1,
       "Chiquimula": 3,
       "San José la Arada": 1,
       "San Jacinto": 2
@@ -14293,96 +15265,96 @@
       "Jocotán": 7,
       "Chiquimula": 3,
       "Esquipulas": 1,
-      "Concepción las Minas": 2,
       "Olopa": 4,
+      "Concepción las Minas": 2,
       "San Juan Ermita": 5,
-      "Quezaltepeque": 1,
       "Ipala": 1,
+      "Quezaltepeque": 1,
       "San José la Arada": 1
     },
     "Género": {
       "Camotán": 6,
       "Jocotán": 7,
       "Esquipulas": 2,
-      "Concepción las Minas": 3,
       "Olopa": 4,
+      "Concepción las Minas": 3,
       "San Juan Ermita": 5,
-      "Quezaltepeque": 2,
       "Ipala": 2,
+      "Quezaltepeque": 2,
       "Chiquimula": 2,
-      "San José la Arada": 1,
-      "San Jacinto": 1
+      "San Jacinto": 1,
+      "San José la Arada": 1
     },
     "Salud": {
       "Chiquimula": 3,
       "Camotán": 4,
       "Jocotán": 4,
       "San Juan Ermita": 4,
-      "Olopa": 3,
       "Quezaltepeque": 3,
       "Ipala": 3,
-      "San José la Arada": 2,
-      "Esquipulas": 2,
+      "Olopa": 3,
+      "San Jacinto": 2,
       "Concepción las Minas": 2,
-      "San Jacinto": 2
+      "San José la Arada": 2,
+      "Esquipulas": 2
     },
     "Agua y saneamiento": {
       "Chiquimula": 2,
       "Esquipulas": 1,
-      "Concepción las Minas": 1,
       "Olopa": 4,
+      "Concepción las Minas": 1,
       "San Juan Ermita": 4,
       "Camotán": 2,
       "Jocotán": 3
     },
     "Infraestructura": {
       "Chiquimula": 2,
-      "Quezaltepeque": 1,
-      "Olopa": 3,
-      "Camotán": 3,
-      "Jocotán": 3,
-      "San Juan Ermita": 3,
       "Concepción las Minas": 1,
+      "Camotán": 3,
       "Ipala": 1,
+      "San Juan Ermita": 3,
+      "Olopa": 3,
+      "Jocotán": 3,
+      "Quezaltepeque": 1,
       "San Jacinto": 1
     },
     "Educación": {
       "Camotán": 5,
       "Jocotán": 5,
       "San Juan Ermita": 2,
-      "Olopa": 2,
       "Quezaltepeque": 2,
-      "Ipala": 2,
-      "San José la Arada": 1,
-      "Esquipulas": 1,
+      "Ipala": 3,
+      "Olopa": 2,
+      "San Jacinto": 1,
+      "Chiquimula": 2,
       "Concepción las Minas": 1,
-      "Chiquimula": 1,
-      "San Jacinto": 1
+      "San José la Arada": 1,
+      "Esquipulas": 1
     },
     "Protección (niñez, migrantes, víctimas de violencia)": {
       "Camotán": 3,
       "Jocotán": 5,
       "San Juan Ermita": 3,
-      "Quezaltepeque": 1,
-      "Olopa": 1,
-      "San José la Arada": 1,
-      "Esquipulas": 1,
+      "San Jacinto": 1,
+      "Chiquimula": 1,
       "Concepción las Minas": 1,
       "Ipala": 1,
-      "Chiquimula": 1,
-      "San Jacinto": 1
+      "San José la Arada": 1,
+      "Olopa": 1,
+      "Esquipulas": 1,
+      "Quezaltepeque": 1
     },
     "Violencia basada en género": {},
     "Migración y movilidad humana": {
       "Camotán": 2,
       "Jocotán": 2,
       "San Juan Ermita": 2,
-      "Olopa": 1,
-      "Esquipulas": 1,
+      "San Jacinto": 1,
       "Concepción las Minas": 1,
-      "Ipala": 1,
       "Chiquimula": 1,
-      "San Jacinto": 1
+      "Ipala": 1,
+      "Olopa": 1,
+      "Esquipulas": 1
     },
     "Reducción de riesgo ante desastres": {
       "Jocotán": 1,
@@ -14622,13 +15594,6 @@
       "municipio": "Chiquimula",
       "lat": 14.79973,
       "lon": -89.58685
-    },
-    {
-      "codigo_lugar": "chiquimula_el_rosario",
-      "lugar_poblado": "El Rosario",
-      "municipio": "Chiquimula",
-      "lat": 14.774316,
-      "lon": -89.527702
     },
     {
       "codigo_lugar": "chiquimula_el_sauce",
@@ -19615,13 +20580,6 @@
       "lon": -89.604709
     },
     {
-      "codigo_lugar": "ipala_cacahuatepeque",
-      "lugar_poblado": "Cacahuatepeque",
-      "municipio": "Ipala",
-      "lat": 14.529763,
-      "lon": -89.54929
-    },
-    {
       "codigo_lugar": "ipala_cana_vieja",
       "lugar_poblado": "Caña Vieja",
       "municipio": "Ipala",
@@ -19657,25 +20615,11 @@
       "lon": -89.653635
     },
     {
-      "codigo_lugar": "ipala_ciracil",
-      "lugar_poblado": "Ciracil",
-      "municipio": "Ipala",
-      "lat": 14.657193,
-      "lon": -89.56969
-    },
-    {
       "codigo_lugar": "ipala_colmenar",
       "lugar_poblado": "Colmenar",
       "municipio": "Ipala",
       "lat": 14.606575,
       "lon": -89.625487
-    },
-    {
-      "codigo_lugar": "ipala_cruz_de_villeda",
-      "lugar_poblado": "Cruz De Villeda",
-      "municipio": "Ipala",
-      "lat": 14.619653,
-      "lon": -89.667463
     },
     {
       "codigo_lugar": "ipala_dolores",
@@ -19692,60 +20636,11 @@
       "lon": -89.554414
     },
     {
-      "codigo_lugar": "ipala_el_amatillo",
-      "lugar_poblado": "El Amatillo",
-      "municipio": "Ipala",
-      "lat": 14.529354,
-      "lon": -89.59642
-    },
-    {
       "codigo_lugar": "ipala_el_apante",
       "lugar_poblado": "El Apante",
       "municipio": "Ipala",
       "lat": 14.570208,
       "lon": -89.562118
-    },
-    {
-      "codigo_lugar": "ipala_el_calvario",
-      "lugar_poblado": "El Calvario",
-      "municipio": "Ipala",
-      "lat": 14.617164,
-      "lon": -89.61169
-    },
-    {
-      "codigo_lugar": "ipala_el_caulote",
-      "lugar_poblado": "El Caulote",
-      "municipio": "Ipala",
-      "lat": 14.553415,
-      "lon": -89.66854
-    },
-    {
-      "codigo_lugar": "ipala_el_chaguite",
-      "lugar_poblado": "El Chaguite",
-      "municipio": "Ipala",
-      "lat": 14.638319,
-      "lon": -89.58161
-    },
-    {
-      "codigo_lugar": "ipala_el_cuje",
-      "lugar_poblado": "El Cuje",
-      "municipio": "Ipala",
-      "lat": 14.53706,
-      "lon": -89.58217
-    },
-    {
-      "codigo_lugar": "ipala_el_jocote",
-      "lugar_poblado": "El Jocote",
-      "municipio": "Ipala",
-      "lat": 14.65163,
-      "lon": -89.57742
-    },
-    {
-      "codigo_lugar": "ipala_el_jute",
-      "lugar_poblado": "El Jute",
-      "municipio": "Ipala",
-      "lat": 14.550052,
-      "lon": -89.55279
     },
     {
       "codigo_lugar": "ipala_el_manantial",
@@ -19797,13 +20692,6 @@
       "lon": -89.67259
     },
     {
-      "codigo_lugar": "ipala_el_suyate",
-      "lugar_poblado": "El Suyate",
-      "municipio": "Ipala",
-      "lat": 14.635113,
-      "lon": -89.61962
-    },
-    {
       "codigo_lugar": "ipala_el_tianque",
       "lugar_poblado": "El Tianque",
       "municipio": "Ipala",
@@ -19839,25 +20727,11 @@
       "lon": -89.597126
     },
     {
-      "codigo_lugar": "ipala_el_jocotillo",
-      "lugar_poblado": "El Jocotillo",
-      "municipio": "Ipala",
-      "lat": 14.506016,
-      "lon": -89.59488
-    },
-    {
       "codigo_lugar": "ipala_julumichapa",
       "lugar_poblado": "Julumichapa",
       "municipio": "Ipala",
       "lat": 14.553293,
       "lon": -89.60242
-    },
-    {
-      "codigo_lugar": "ipala_la_coronada",
-      "lugar_poblado": "La Coronada",
-      "municipio": "Ipala",
-      "lat": 14.617298,
-      "lon": -89.58763
     },
     {
       "codigo_lugar": "ipala_la_cuesta",
@@ -19888,39 +20762,11 @@
       "lon": -89.596751
     },
     {
-      "codigo_lugar": "ipala_la_granja",
-      "lugar_poblado": "La Granja",
-      "municipio": "Ipala",
-      "lat": 14.643851,
-      "lon": -89.58733
-    },
-    {
-      "codigo_lugar": "ipala_la_laguna",
-      "lugar_poblado": "La Laguna",
-      "municipio": "Ipala",
-      "lat": 14.632802,
-      "lon": -89.546671
-    },
-    {
-      "codigo_lugar": "ipala_la_lima",
-      "lugar_poblado": "La Lima",
-      "municipio": "Ipala",
-      "lat": 14.525985,
-      "lon": -89.55585
-    },
-    {
       "codigo_lugar": "ipala_la_pena",
       "lugar_poblado": "La Peña",
       "municipio": "Ipala",
       "lat": 14.514345,
       "lon": -89.60038
-    },
-    {
-      "codigo_lugar": "ipala_la_pila",
-      "lugar_poblado": "La Pila",
-      "municipio": "Ipala",
-      "lat": 14.624589,
-      "lon": -89.65533
     },
     {
       "codigo_lugar": "ipala_la_tuna",
@@ -19935,13 +20781,6 @@
       "municipio": "Ipala",
       "lat": 14.538616,
       "lon": -89.545844
-    },
-    {
-      "codigo_lugar": "ipala_cofradias",
-      "lugar_poblado": "Cofradias",
-      "municipio": "Ipala",
-      "lat": 14.569794,
-      "lon": -89.68219
     },
     {
       "codigo_lugar": "ipala_las_cruces",
@@ -19986,13 +20825,6 @@
       "lon": -89.58928
     },
     {
-      "codigo_lugar": "ipala_los_achiotes",
-      "lugar_poblado": "Los Achiotes",
-      "municipio": "Ipala",
-      "lat": 14.486699,
-      "lon": -89.5808
-    },
-    {
       "codigo_lugar": "ipala_los_cerritos",
       "lugar_poblado": "Los Cerritos",
       "municipio": "Ipala",
@@ -20000,32 +20832,11 @@
       "lon": -89.5774
     },
     {
-      "codigo_lugar": "ipala_los_horcones",
-      "lugar_poblado": "Los Horcones",
-      "municipio": "Ipala",
-      "lat": 14.547485,
-      "lon": -89.691673
-    },
-    {
-      "codigo_lugar": "ipala_monte_grande",
-      "lugar_poblado": "Monte Grande",
-      "municipio": "Ipala",
-      "lat": 14.642846,
-      "lon": -89.556975
-    },
-    {
       "codigo_lugar": "ipala_el_napoleon",
       "lugar_poblado": "El Napoleon",
       "municipio": "Ipala",
       "lat": 14.626495,
       "lon": -89.570009
-    },
-    {
-      "codigo_lugar": "ipala_el_obraje",
-      "lugar_poblado": "El Obraje",
-      "municipio": "Ipala",
-      "lat": 14.624259,
-      "lon": -89.63506
     },
     {
       "codigo_lugar": "ipala_la_oscurana",
@@ -20061,20 +20872,6 @@
       "municipio": "Ipala",
       "lat": 14.579383,
       "lon": -89.562244
-    },
-    {
-      "codigo_lugar": "ipala_san_francisco",
-      "lugar_poblado": "San Francisco",
-      "municipio": "Ipala",
-      "lat": 14.546608,
-      "lon": -89.68699
-    },
-    {
-      "codigo_lugar": "ipala_san_isidro",
-      "lugar_poblado": "San Isidro",
-      "municipio": "Ipala",
-      "lat": 14.579394,
-      "lon": -89.66318
     },
     {
       "codigo_lugar": "ipala_san_juan",
@@ -20137,6 +20934,19 @@
       ],
       "programas": [
         "Fortalecimiento de la resiliencia de los hogares en el Corredor Seco de Guatemala para vivir mejor: Aumento de capacidades para la seguridad hídrica y alimentaria"
+      ]
+    },
+    {
+      "codigo_lugar": "adicional:ipala:la_sarzona",
+      "lugar_poblado": "La Sarzona",
+      "municipio": "Ipala",
+      "referencia_lugar": "Caserío",
+      "estado_validacion": "Pendiente de validación",
+      "organizaciones": [
+        "Adiso"
+      ],
+      "programas": [
+        "Entrega de Pilones para Huertos Escolares"
       ]
     },
     {
@@ -20247,6 +21057,15 @@
       "organizaciones": [
         "Asociación Regional Campesina Ch'ortí' -ASORECH-",
         "Banco Aleman- KfW"
+      ]
+    },
+    {
+      "lugar_poblado": "Jicamapa",
+      "municipio": "Ipala",
+      "sector": "Seguridad alimentaria y nutricional",
+      "organizaciones": [
+        "Adiso",
+        "Asociación Regional Campesina Ch'ortí' -ASORECH-"
       ]
     },
     {
@@ -21267,6 +22086,15 @@
     {
       "lugar_poblado": "El Chaparroncito",
       "municipio": "Ipala",
+      "sector": "Seguridad alimentaria y nutricional",
+      "organizaciones": [
+        "Adiso",
+        "Banco Aleman- KfW"
+      ]
+    },
+    {
+      "lugar_poblado": "El Chaparroncito",
+      "municipio": "Ipala",
       "sector": "Género",
       "organizaciones": [
         "Asociación Paz y Bien Guatemala",
@@ -21611,6 +22439,15 @@
       ]
     },
     {
+      "lugar_poblado": "El Sauce",
+      "municipio": "Chiquimula",
+      "sector": "Seguridad alimentaria y nutricional",
+      "organizaciones": [
+        "Adiso",
+        "FAO Naciones Unidas"
+      ]
+    },
+    {
       "lugar_poblado": "El Cerron",
       "municipio": "Olopa",
       "sector": "Desarrollo económico local",
@@ -21626,6 +22463,15 @@
       "organizaciones": [
         "Asociación Paz y Bien Guatemala",
         "FAO Naciones Unidas"
+      ]
+    },
+    {
+      "lugar_poblado": "El Chaparroncito",
+      "municipio": "Ipala",
+      "sector": "Educación",
+      "organizaciones": [
+        "Adiso",
+        "Asociación Paz y Bien Guatemala"
       ]
     }
   ],
@@ -21711,7 +22557,7 @@
       "con_cantidad": true
     },
     "Escuelas o centros educativos": {
-      "registros": 1,
+      "registros": 2,
       "cantidad": 0,
       "con_cantidad": false
     },
@@ -21857,16 +22703,16 @@
     }
   },
   "inversion": {
-    "programas_con_monto": 25,
+    "programas_con_monto": 26,
     "programas_sin_monto": 0,
     "nota_metodologica": "La inversión se conserva como rango reportado. No se calculan puntos medios ni se distribuyen montos entre municipios o sectores."
   },
   "control": {
-    "registros_kobo": 19,
-    "programas_procesados": 25,
+    "registros_kobo": 20,
+    "programas_procesados": 26,
     "lugares_catalogo": 996,
     "lugares_con_coordenadas": 996,
-    "lugares_adicionales_reportados": 4,
+    "lugares_adicionales_reportados": 5,
     "lugares_recuperados_de_otros_campos": 0,
     "programas_comunitarios_sin_lugares": 0,
     "programas_con_grupos_en_cero": 3
